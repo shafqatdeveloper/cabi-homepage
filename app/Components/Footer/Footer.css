@@ -1,0 +1,132 @@
+.footer-main-div {
+    background-color: #1a2f65;
+    padding: 4rem 4.5rem;
+    color: white;
+    height: fit-content;
+}
+
+.bottombar-main-div {
+    background-color: #122147;
+    padding: 8px 4.5rem;
+    color: white;
+    height: fit-content;
+    font-size: 11px;
+}
+
+.bottombar-links-section {
+    text-decoration: none;
+    color: rgb(207, 206, 206);
+}
+
+.bottombar-links-section:hover {
+    color: rgb(255, 255, 255);
+    transform: scale(1.02);
+    transition: all 0.1s;
+}
+
+
+.title-section {
+    flex: 1;
+    min-width: 300px;
+    max-width: 30%;
+}
+
+.footer-links-section {
+    flex: 1;
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+}
+
+.footer-social-icon-link {
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    border-radius: 100%;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.footer-social-icon-link:hover {
+    background-color: #446df1;
+    transform: translateY(-4px);
+}
+
+.right-link {
+    font-size: 13px;
+}
+
+.dowload-app-btn {
+    border: 1px solid white;
+    width: max-content;
+    padding: 4px 16px;
+    border-radius: 50px;
+}
+
+.download-app-title {
+    margin-top: 2rem;
+    font-size: larger;
+}
+
+.dowload-app-desc {
+    line-height: 16px;
+    color: #9CA5BD;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 0;
+    margin: 0;
+}
+
+.dowload-app-desc span {
+    color: white;
+    font-size: 16px;
+}
+
+.paragraph-p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+
+.right-title {
+    font-size: larger;
+    padding-bottom: 10px;
+}
+
+
+@media (max-width:768) {
+    .title-section {
+        max-width: 100%;
+    }
+
+    .footer-main-div {
+        padding: 5rem 1.5rem;
+    }
+
+    .footer-links-section {
+        width: 100%;
+    }
+
+    .bottombar-main-div {
+        padding: 8px 1.5rem;
+    }
+
+}
+
+@media (min-width:769px) and (max-width:991px) {
+    .footer-main-div {
+        padding: 5rem 1.5rem;
+    }
+
+    .title-section {
+        max-width: 100%;
+    }
+
+    .footer-links-section {
+        width: 100%;
+    }
+}
