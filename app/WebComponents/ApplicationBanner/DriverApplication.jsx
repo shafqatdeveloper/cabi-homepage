@@ -46,7 +46,7 @@ const DriverApplication = () => {
                 </section>
                 <section className="app-right-container">
                     <h3>Driver Application</h3>
-                    <p className="p3 mt-4">
+                    <p className="p3 mt-4 app-description">
                         The Cabi Driver App makes it easy for drivers to receive job requests, follow real-time navigation, and manage their trips. It&apos;s built for speed, accuracy, and smooth daily operation.
                     </p>
 
@@ -63,17 +63,25 @@ const DriverApplication = () => {
 
                         <div className="download-app-cards d-flex flex-column flex-xl-row align-xl-items-center gap-5 mt-4">
                             <div className="d-flex align-items-center gap-2">
-                                <FaApple size={50} />
-                                <div className="d-flex flex-column gap-0 download-app-card">
-                                    <p id="download-heading">Download on the</p>
-                                    <span className="fs-3">App Store</span>
+                                <div>
+                                    <Image
+                                        src="/apple-v2.webp"
+                                        alt="Cabi Driver App on mobile screen"
+                                        width={180}
+                                        height={150}
+                                        className="img-fluid"
+                                    />
                                 </div>
                             </div>
                             <div className="d-flex align-items-center gap-2">
-                                <FaGooglePlay size={40} />
-                                <div className="d-flex flex-column gap-0 download-app-card">
-                                    <p id="download-heading">Get it on</p>
-                                    <span className="fs-3">Google Play</span>
+                                <div>
+                                    <Image
+                                        src="/google-v2.webp"
+                                        alt="Cabi Driver App on mobile screen"
+                                        width={180}
+                                        height={150}
+                                        className="img-fluid"
+                                    />
                                 </div>
                             </div>
                         </div>

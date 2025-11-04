@@ -4,10 +4,14 @@ import React from 'react'
 import Image from 'next/image'
 import { CiMenuBurger } from 'react-icons/ci'
 import { AiOutlineMenu } from 'react-icons/ai'
+import { useRouter } from 'next/navigation'
 
 const width = window && window.innerWidth
 
+
+
 const Navbar = () => {
+    const navigate = useRouter()
     return (
         <nav className="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
             <div className="container-fluid px-lg-5">
@@ -36,22 +40,22 @@ const Navbar = () => {
                 <div className="collapse navbar-collapse justify-content-end" id="navbarNav">
                     <ul className="navbar-nav">
                         <li className="nav-item">
-                            <Link className="nav-link active fw-semibold position-relative" href="#">
+                            <span onClick={() => navigate.push('/')} className="nav-link active fw-semibold position-relative" href="/">
                                 Home
                                 <span className="active-underline"></span>
-                            </Link>
+                            </span>
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" href="#">About Us</Link>
+                            <span onClick={() => navigate.push('#')} className="nav-link">About Us</span>
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" href="#">Features</Link>
+                            <span onClick={() => navigate.push('#')} className="nav-link">Features</span>
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" href="#">Contact</Link>
+                            <span onClick={() => navigate.push('#')} className="nav-link" >Contact</span>
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" href="#">Pricing</Link>
+                            <span onClick={() => navigate.push('#')} className="nav-link" href="#">Pricing</span>
                         </li>
                     </ul>
                 </div>

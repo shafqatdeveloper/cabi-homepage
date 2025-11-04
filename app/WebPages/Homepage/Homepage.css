@@ -171,6 +171,7 @@
 .why-cabi-feature-card {
     border-radius: 15px;
     color: white;
+    padding: 1.5rem;
     transition: transform 0.4s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -186,9 +187,7 @@
 .why-cabi-feature-icon {
     color: #182F64;
     border-radius: 100%;
-    padding: 13px;
-    min-width: 45px;
-    min-height: 45px;
+    padding: 15px;
     transition: transform 0.3s ease;
 }
 
@@ -201,6 +200,10 @@
     font-weight: 600;
     color: white;
     font-family: var(--font-poppins);
+}
+
+.why-cabi-feature-text p {
+    color: rgba(255, 255, 255, 0.81) !important;
 }
 
 

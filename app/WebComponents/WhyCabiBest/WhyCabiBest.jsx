@@ -50,11 +50,11 @@ const WhyCabiBest = () => {
                 </p>
             </div>
 
-            <section className="container mt-3">
-                <div className="row g-4 justify-content-center">
+            <section className="why-cabi-best-container mt-3 px-0 mx-md-2">
+                <div className="row g-5 justify-content-center">
                     {features.map((feature) => (
-                        <div key={feature.title} className="col-12 col-sm-10 col-md-6 col-lg-4 d-flex">
-                            <div className="d-flex gap-3 align-items-start why-cabi-feature-card p-4 w-100">
+                        <div key={feature.title} className="col-12 col-sm-10 col-md-6 col-lg-4 d-flex cabi-feature-title">
+                            <div className="d-flex gap-4 align-items-start why-cabi-feature-card w-100">
                                 <span className="why-cabi-feature-icon d-flex align-items-center justify-content-center bg-white">
                                     {feature.icon}
                                 </span>

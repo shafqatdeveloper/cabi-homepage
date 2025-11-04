@@ -38,7 +38,7 @@ const CompanyApplication = () => {
             <div className="d-flex flex-column flex-md-row align-items-center w-100 justify-content-center app-main-container">
                 <section className="app-right-container text-center text-md-start">
                     <h3>Company Application</h3>
-                    <p className="mt-4 p3">
+                    <p className="mt-4 p3 app-description">
                         The Cabi Driver App is built to simplify daily operations for drivers —
                         from receiving jobs and navigating routes to tracking earnings and managing
                         schedules, all in one smooth experience.
@@ -57,17 +57,25 @@ const CompanyApplication = () => {
 
                         <div className="download-app-cards d-flex flex-column flex-xl-row align-xl-items-center gap-5 mt-4">
                             <div className="d-flex align-items-center gap-2">
-                                <FaApple size={50} />
-                                <div className="d-flex flex-column gap-0 download-app-card">
-                                    <p id="download-heading">Download on the</p>
-                                    <span className="fs-4">App Store</span>
+                                <div>
+                                    <Image
+                                        src="/apple-v2.webp"
+                                        alt="Cabi Driver App on mobile screen"
+                                        width={180}
+                                        height={150}
+                                        className="img-fluid"
+                                    />
                                 </div>
                             </div>
                             <div className="d-flex align-items-center gap-2">
-                                <FaGooglePlay size={40} />
-                                <div className="d-flex flex-column gap-0 download-app-card">
-                                    <p id="download-heading">Get it on</p>
-                                    <span className="fs-4">Google Play</span>
+                                <div>
+                                    <Image
+                                        src="/google-v2.webp"
+                                        alt="Cabi Driver App on mobile screen"
+                                        width={180}
+                                        height={150}
+                                        className="img-fluid"
+                                    />
                                 </div>
                             </div>
                         </div>

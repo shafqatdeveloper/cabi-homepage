@@ -9,28 +9,28 @@ const Topbar = () => {
         <>
             <div id="topbar" className="d-flex justify-content-between align-items-center">
                 <div className="contact-links">
-                    <Link className="contact-link-topbar" href="tel:07950900190">
-                        <FaPhoneAlt size={14} />
+                    <Link className="contact-link-topbar" id='phone-link' href="tel:07950900190">
+                        <FaPhoneAlt size={13} />
                         07950900190
                     </Link>
                     <Link className="contact-link-topbar" href="mailto:info@metadevzone.com">
-                        <IoMail size={15} />
+                        <IoMail size={16} />
                         info@metadevzone.com
                     </Link>
                 </div>
 
                 <div className="social-links d-none d-md-flex">
                     <Link className="social-link" href="https://facebook.com">
-                        <FaFacebookF size={15} />
+                        <FaFacebookF size={14} />
                     </Link>
                     <Link className="social-link" href="https://instagram.com">
-                        <FaInstagram size={15} />
+                        <FaInstagram size={14} />
                     </Link>
                     <Link className="social-link" href="https://twitter.com">
-                        <FaTwitter size={15} />
+                        <FaTwitter size={14} />
                     </Link>
                     <Link className="social-link" href="https://youtube.com">
-                        <FaYoutube size={15} />
+                        <FaYoutube size={14} />
                     </Link>
                 </div>
             </div>
